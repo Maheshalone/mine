@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:pathData="M24,0 L72,0 C85.255,0 96,10.745 96,24 L96,72 C96,85.255 85.255,96 72,96 L24,96 C10.745,96 0,85.255 0,72 L0,24 C0,10.745 10.745,0 24,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="96"
+                android:endY="96">
+                <item android:offset="0" android:color="#FF31E57B" />
+                <item android:offset="1" android:color="#FF10BC58" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Authentic Android robot head antennae + dome + cutout eyes -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M34,36 L26,22 M62,36 L70,22" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M18,64 C18,46.88 31.43,33 48,33 C64.57,33 78,46.88 78,64 Z M37.5,50 C37.5,52.21 35.71,54 33.5,54 C31.29,54 29.5,52.21 29.5,50 C29.5,47.79 31.29,46 33.5,46 C35.71,46 37.5,47.79 37.5,50 Z M66.5,50 C66.5,52.21 64.71,54 62.5,54 C60.29,54 58.5,52.21 58.5,50 C58.5,47.79 60.29,46 62.5,46 C64.71,46 66.5,47.79 66.5,50 Z" />
+</vector>

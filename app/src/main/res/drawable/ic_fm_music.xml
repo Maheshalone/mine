@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:pathData="M24,0 L72,0 C85.255,0 96,10.745 96,24 L96,72 C96,85.255 85.255,96 72,96 L24,96 C10.745,96 0,85.255 0,72 L0,24 C0,10.745 10.745,0 24,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="96"
+                android:endY="96">
+                <item android:offset="0" android:color="#FFFF6F8B" />
+                <item android:offset="1" android:color="#FFFF3B60" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Authentic rounded hollow-ring eighth music note matching File manager Music tile -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M53,21 C53,18.24 55.24,16 58,16 C59.0,16 59.95,16.3 60.75,16.82 L73.25,24.8 C75.58,26.29 76.26,29.38 74.77,31.71 C73.28,34.04 70.19,34.72 67.86,33.23 L63,30.13 L63,56 C63,67.05 54.05,76 43,76 C31.95,76 23,67.05 23,56 C23,44.95 31.95,36 43,36 C46.62,36 50.02,36.96 52.95,38.64 L53,21 Z M43,46 C37.48,46 33,50.48 33,56 C33,61.52 37.48,66 43,66 C48.52,66 53,61.52 53,56 C53,50.48 48.52,46 43,46 Z"
+        android:fillType="evenOdd" />
+</vector>

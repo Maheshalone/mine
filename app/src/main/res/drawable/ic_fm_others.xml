@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:pathData="M24,0 L72,0 C85.255,0 96,10.745 96,24 L96,72 C96,85.255 85.255,96 72,96 L24,96 C10.745,96 0,85.255 0,72 L0,24 C0,10.745 10.745,0 24,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="96"
+                android:endY="96">
+                <item android:offset="0" android:color="#FFBBC5D1" />
+                <item android:offset="1" android:color="#FF95A2B0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Crisp folded document sheet matching File manager Others tile -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M31,18 L55.5,18 C57.1,18 58.6,18.63 59.7,19.76 L70.24,30.3 C71.37,31.4 72,32.9 72,34.5 L72,72 C72,75.31 69.31,78 66,78 L31,78 C27.69,78 25,75.31 25,72 L25,24 C25,20.69 27.69,18 31,18 Z" />
+    <path
+        android:fillColor="#FFD8E0E8"
+        android:pathData="M56,18 L56,31 C56,32.66 57.34,34 59,34 L72,34 Z" />
+</vector>

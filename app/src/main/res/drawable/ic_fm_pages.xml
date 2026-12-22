@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:pathData="M24,0 L72,0 C85.255,0 96,10.745 96,24 L96,72 C96,85.255 85.255,96 72,96 L24,96 C10.745,96 0,85.255 0,72 L0,24 C0,10.745 10.745,0 24,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="96"
+                android:endY="96">
+                <item android:offset="0" android:color="#FF7F96FF" />
+                <item android:offset="1" android:color="#FF4C66FB" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Crisp planet/web page orbit glyph matching File manager Pages tile -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M48,25 C60.7,25 71,35.3 71,48 C71,60.7 60.7,71 48,71 C35.3,71 25,60.7 25,48 C25,35.3 35.3,25 48,25 Z" />
+    <path
+        android:strokeColor="#FF5F78FC"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round"
+        android:pathData="M18,62 C32,52 60,36 78,30" />
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M20,61 C33,52 59,37 76,31" />
+</vector>

@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:pathData="M24,0 L72,0 C85.255,0 96,10.745 96,24 L96,72 C96,85.255 85.255,96 72,96 L24,96 C10.745,96 0,85.255 0,72 L0,24 C0,10.745 10.745,0 24,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="96"
+                android:endY="96">
+                <item android:offset="0" android:color="#FF47A6FF" />
+                <item android:offset="1" android:color="#FF1A73FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Crisp rounded download arrow matching File manager Downloads tile -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M41,18 C38.79,18 37,19.79 37,22 L37,48 L25.5,48 C22.3,48 20.6,51.8 22.8,54.2 L45.3,77.6 C46.8,79.1 49.2,79.1 50.7,77.6 L73.2,54.2 C75.4,51.8 73.7,48 70.5,48 L59,48 L59,22 C59,19.79 57.21,18 55,18 Z" />
+</vector>

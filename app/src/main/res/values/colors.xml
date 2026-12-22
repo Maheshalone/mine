@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Chromium GM3 Light Surface & Palette Tokens (Theme.BrowserUI.Light) -->
+    <color name="gm3_baseline_surface_light">#FFFFFFFF</color>
+    <color name="gm3_baseline_surface_bright_light">#FFF8FAFD</color>
+    <color name="gm3_baseline_surface_dim_light">#FFD8DCE2</color>
+    <color name="gm3_baseline_surface_container_lowest_light">#FFFFFFFF</color>
+    <color name="gm3_baseline_surface_container_low_light">#FFF8FAFD</color>
+    <color name="gm3_baseline_surface_container_light">#FFF0F4F9</color>
+    <color name="gm3_baseline_surface_container_high_light">#FFE9EEF6</color>
+    <color name="gm3_baseline_surface_container_highest_light">#FFDDE3EA</color>
+    <color name="baseline_neutral_10">#FF1F1F1F</color>
+    <color name="baseline_neutral_20">#FF303030</color>
+    <color name="baseline_neutral_95">#FFF2F2F2</color>
+    <color name="baseline_neutral_variant_30">#FF444746</color>
+    <color name="baseline_neutral_variant_50">#FF747775</color>
+    <color name="baseline_neutral_variant_80">#FFC4C7C5</color>
+    <color name="baseline_primary_40">#FF0B57D0</color>
+    <color name="baseline_primary_90">#FFD3E3FD</color>
+    <color name="baseline_primary_30">#FF041E49</color>
+    <color name="baseline_secondary_90">#FFC2E7FF</color>
+    <color name="baseline_secondary_30">#FF001D35</color>
+    <color name="baseline_error_40">#FFB3261E</color>
+
+    <!-- Chromium GM3 Dark Surface & Palette Tokens (Theme.BrowserUI.Dark) -->
+    <color name="gm3_baseline_surface_dark">#FF28292A</color>
+    <color name="gm3_baseline_surface_bright_dark">#FF39393B</color>
+    <color name="gm3_baseline_surface_dim_dark">#FF131314</color>
+    <color name="gm3_baseline_surface_container_dark">#FF1F1F1F</color>
+    <color name="gm3_baseline_surface_container_high_dark">#FF28292A</color>
+    <color name="gm3_baseline_surface_container_highest_dark">#FF333537</color>
+    <color name="baseline_neutral_90">#FFE3E3E3</color>
+
+    <!-- Chromium colors.xml tokens -->
+    <color name="default_primary_color">#FFF2F2F2</color>
+    <color name="input_underline_error_color">#FFD32F2F</color>
+    <color name="explanation_text_color">#FF909090</color>
+    <color name="divider_color_light">#FFDADCE0</color>
+    <color name="color_primary_with_alpha_10">#1A0B57D0</color>
+    <color name="iph_highlight_color">@color/color_primary_with_alpha_10</color>
+    <color name="menu_highlight_color">@color/gm3_baseline_surface_container_highest_light</color>
+</resources>

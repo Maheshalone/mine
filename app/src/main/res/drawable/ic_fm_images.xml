@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:pathData="M24,0 L72,0 C85.255,0 96,10.745 96,24 L96,72 C96,85.255 85.255,96 72,96 L24,96 C10.745,96 0,85.255 0,72 L0,24 C0,10.745 10.745,0 24,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="96"
+                android:endY="96">
+                <item android:offset="0" android:color="#FF40CCFF" />
+                <item android:offset="1" android:color="#FF1299EE" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Crisp sun dot + twin mountain peaks matching File manager Images tile -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M67,29 C67,33.42 63.42,37 59,37 C54.58,37 51,33.42 51,29 C51,24.58 54.58,21 59,21 C63.42,21 67,24.58 67,29 Z M18.5,71 C16.3,71 15.05,68.48 16.36,66.71 L34.6,41.9 C36.2,39.73 39.46,39.77 41.0,41.98 L54.1,60.75 L61.7,51.2 C63.28,49.22 66.29,49.24 67.85,51.23 L79.7,66.5 C81.07,68.26 79.82,71 77.6,71 Z" />
+</vector>

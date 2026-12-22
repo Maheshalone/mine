@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">QuickBrowse</string>
+
+    <!-- Top bar & search -->
+    <string name="cd_open_menu">Open browser menu</string>
+    <string name="cd_open_extensions">Open extensions</string>
+    <string name="cd_more_options">More options</string>
+    <string name="search_placeholder">Search Google or type URL...</string>
+    <string name="cd_google_logo">Google search</string>
+    <string name="cd_voice_search">Voice search</string>
+    <string name="cd_google_lens">Search with camera</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_clear_search">Clear search</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_add">+ Add</string>
+    <string name="dialog_add_shortcut_title">Add shortcut</string>
+    <string name="label_site_name">Name</string>
+    <string name="label_site_url">URL</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_add">Add</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_done">Done</string>
+
+    <!-- Discover -->
+    <string name="discover_title">Discover</string>
+    <string name="cd_discover_settings">Discover settings</string>
+    <string name="cd_share_article">Share article</string>
+    <string name="cd_article_options">More article options</string>
+    <string name="discover_hidden_title">Discover feed is paused</string>
+    <string name="discover_hidden_subtitle">Turn Discover back on in settings to see tailored news and stories.</string>
+    <string name="discover_turn_on">Turn on Discover</string>
+
+    <!-- Bottom bar -->
+    <string name="cd_nav_home">Home</string>
+    <string name="cd_nav_bookmarks">Bookmarks</string>
+    <string name="cd_nav_cloud_sync">Cloud sync and uploads</string>
+    <string name="cd_nav_new_tab">New tab</string>
+    <string name="cd_nav_tabs">Open tabs switcher</string>
+
+    <!-- Sheets & overlays -->
+    <string name="drawer_header_title">QuickBrowse</string>
+    <string name="drawer_header_subtitle">Fast, clean mobile browsing</string>
+    <string name="extensions_sheet_title">Extensions</string>
+    <string name="bookmarks_sheet_title">Bookmarks &amp; Saved</string>
+    <string name="cloud_sheet_title">Cloud Sync &amp; Uploads</string>
+    <string name="tabs_screen_title">Open tabs</string>
+    <string name="voice_listening_prompt">Speak now to search…</string>
+    <string name="lens_sheet_title">Search with camera</string>
+    <string name="share_sheet_title">Share via</string>
+    <string name="discover_settings_title">Manage Discover</string>
+    <string name="menu_go_home">Home</string>
+    <string name="menu_new_tab">New tab</string>
+    <string name="menu_open_tabs">Open tabs</string>
+
+    <!-- Chromium Fusebox layouts -->
+    <string name="acc_remove_attachment">Remove attachment</string>
+    <string name="acc_remove_image_attachment">Remove image attachment</string>
+    <string name="accessibility_omnibox_context_popup_title">Add to your search options</string>
+    <string name="fusebox_add_to_your_search_header">Add to your search</string>
+    <string name="fusebox_recent_tabs_header">Recent tabs</string>
+    <string name="fusebox_tools_header">Tools</string>
+    <string name="fusebox_models_header">Models</string>
+    <string name="fusebox_more_options">More options</string>
+    <string name="fusebox_pick_file">Files</string>
+    <string name="fusebox_pick_drive">Google Drive</string>
+    <string name="fusebox_add_current_tab">Ask about this page</string>
+    <string name="fusebox_current_tab_short">This tab</string>
+    <string name="fusebox_pick_picture">Gallery</string>
+    <string name="fusebox_camera">Camera</string>
+    <string name="fusebox_pick_tabs">Tabs</string>
+    <string name="accessibility_omnibox_open_context_popup">Add to your search</string>
+    <string name="accessibility_omnibox_reset_mode">Reset search mode</string>
+    <string name="ntp_compose_submit_button_a11y_label">Submit search</string>
+    <string name="location_status_not_secure">Not secure</string>
+    <string name="location_status_internal">Internal</string>
+    <string name="location_status_secure_desc">Connection is secure</string>
+    <string name="location_status_info_desc">Site information</string>
+    <string name="accessibility_omnibox_suggested_items">%1$d suggested items</string>
+    <string name="acc_omnibox_suggestion_type_conversation">conversation</string>
+    <string name="acc_omnibox_suggestion_type_search">search</string>
+    <string name="acc_omnibox_suggestion_type_navigation">navigation</string>
+    <string name="acc_omnibox_suggestion_in_group_with_type">%1$s, %2$s, %3$s of %4$s in %5$s</string>
+    <string name="acc_omnibox_suggestion_in_group_with_type_and_description">%1$s, %2$s, %3$s, %4$s of %5$s in %6$s</string>
+    <string name="autocomplete_match_description_separator"> — </string>
+    <string name="drive_consent_loading_desc">Loading content…</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "QuickBrowse",
+  "description": "Mobile browser start screen UI with Google search pill, quick-access brand shortcuts, Discover news feed, and interactive 35-tab switcher",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

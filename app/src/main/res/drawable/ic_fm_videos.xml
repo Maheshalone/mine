@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:pathData="M24,0 L72,0 C85.255,0 96,10.745 96,24 L96,72 C96,85.255 85.255,96 72,96 L24,96 C10.745,96 0,85.255 0,72 L0,24 C0,10.745 10.745,0 24,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="96"
+                android:endY="96">
+                <item android:offset="0" android:color="#FFA67CFF" />
+                <item android:offset="1" android:color="#FF763AF5" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Crisp rounded play triangle matching File manager Videos tile -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M33,26.2 C33,21.58 38.05,18.74 42.0,21.14 L72.4,42.94 C76.1,45.28 76.1,50.72 72.4,53.06 L42.0,74.86 C38.05,77.26 33,74.42 33,69.8 Z" />
+</vector>

@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:pathData="M24,0 L72,0 C85.255,0 96,10.745 96,24 L96,72 C96,85.255 85.255,96 72,96 L24,96 C10.745,96 0,85.255 0,72 L0,24 C0,10.745 10.745,0 24,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="96"
+                android:endY="96">
+                <item android:offset="0" android:color="#FFFFDA3A" />
+                <item android:offset="1" android:color="#FFF5B300" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Crisp rounded document lines matching File manager Documents tile -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M24,25 C24,21.69 26.69,19 30,19 L66,19 C69.31,19 72,21.69 72,25 C72,28.31 69.31,31 66,31 L30,31 C26.69,31 24,28.31 24,25 Z M24,48 C24,44.69 26.69,42 30,42 L66,42 C69.31,42 72,44.69 72,48 C72,51.31 69.31,54 66,54 L30,54 C26.69,54 24,51.31 24,48 Z M24,71 C24,67.69 26.69,65 30,65 L51,65 C54.31,65 57,67.69 57,71 C57,74.31 54.31,77 51,77 L30,77 C26.69,77 24,74.31 24,71 Z" />
+</vector>
